@@ -20,9 +20,9 @@ import org.slf4j.LoggerFactory;
  * Spark-based HTTP server for live resume preview.
  *
  * Routes:
- *   {@code GET /}           — live HTML with injected reload script
- *   {@code GET /resume.pdf} — current generated PDF
- *   {@code GET /__version}  — SHA-256 fingerprint used by the client reload script
+ *   {@code GET /}           - live HTML with injected reload script
+ *   {@code GET /resume.pdf} - current generated PDF
+ *   {@code GET /__version}  - SHA-256 fingerprint used by the client reload script
  */
 public final class ResumePreviewServer {
 

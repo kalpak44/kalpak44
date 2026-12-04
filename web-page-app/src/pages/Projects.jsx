@@ -63,7 +63,7 @@ export default function Projects() {
 
                     <div className="pp-item__actions">
                       {/* Duplicates the title's destination, so it is skipped in
-                          the tab order — the GitHub and live links below point
+                          the tab order - the GitHub and live links below point
                           somewhere else and stay reachable. */}
                       <Link
                         to={`/projects/${project.id}`}

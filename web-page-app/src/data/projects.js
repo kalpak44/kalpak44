@@ -1,5 +1,5 @@
 import bunkerMd from './projects/bunker.md?raw'
-import nocoAiToolsMd from './projects/noco-ai-tools.md?raw'
+import nocoGoogleConnectorMd from './projects/noco-google-connector.md?raw'
 import homelabMd from './projects/homelab.md?raw'
 import workspacedMd from './projects/workspaced-ai.md?raw'
 import codeViewerMd from './projects/code-viewer-bot.md?raw'
@@ -126,10 +126,10 @@ export const projects = [
     details: k8sUtilMd,
   },
   {
-    id: 'noco-ai-tools',
+    id: 'noco-google-connector',
     title: 'google-connector - NocoBase Plugin for Google + AI',
     summary:
-      'A NocoBase plugin that connects NocoBase AI employees to Gmail and Google Calendar via OAuth. Lets AI agents list, read, and send emails and manage calendar events on behalf of the logged-in user — with automatic token rotation and per-user isolation.',
+      'A NocoBase plugin that connects NocoBase AI employees to Gmail and Google Calendar via OAuth. Lets AI agents list, read, and send emails and manage calendar events on behalf of the logged-in user - with automatic token rotation and per-user isolation.',
     technologies: [
       'TypeScript',
       'NocoBase',
@@ -141,9 +141,9 @@ export const projects = [
       'nginx',
       'GitHub Actions',
     ],
-    github: 'https://github.com/kalpak44/plugin-noco-tools',
-    url: 'https://noco-google-connector.pavel-usanli.online/',
-    details: nocoAiToolsMd,
+    github: 'https://github.com/kalpak44/deepcraft-nocobase/releases',
+    url: 'https://kalpak44.github.io/noco-google-connector-web-page/',
+    details: nocoGoogleConnectorMd,
   },
   {
     id: 'capacity-planner',

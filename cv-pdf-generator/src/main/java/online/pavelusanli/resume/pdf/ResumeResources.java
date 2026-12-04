@@ -10,8 +10,8 @@ import java.nio.file.Path;
  * Resolves the resume template and avatar image from a {@code dataDir} on the filesystem.
  *
  * Expected layout:
- *   {@code <dataDir>/resume.ftl}   — FreeMarker template
- *   {@code <dataDir>/profile.jpg}  — avatar image
+ *   {@code <dataDir>/resume.ftl}   - FreeMarker template
+ *   {@code <dataDir>/profile.jpg}  - avatar image
  */
 public final class ResumeResources {
 

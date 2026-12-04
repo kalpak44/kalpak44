@@ -1,4 +1,4 @@
-# Java 25 (LTS). The tag pins the JDK deliberately — see the maven `ignore` entry in
+# Java 25 (LTS). The tag pins the JDK deliberately - see the maven `ignore` entry in
 # homelab-infra's terraform/github/kalpak44/dependabot.yml, which keeps Dependabot from
 # walking this onto a non-LTS Java.
 FROM maven:3.9.16-eclipse-temurin-25 AS pdf-builder
@@ -15,7 +15,7 @@ COPY cv-pdf-generator/src ./cv-pdf-generator/src
 COPY cv-pdf-generator/data ./cv-pdf-generator/data
 
 # Tests run here on purpose. This stage is what actually produces the shipped PDF, so
-# skipping them meant the image could be built from code whose tests fail — and they are
+# skipping them meant the image could be built from code whose tests fail - and they are
 # the only thing asserting that the PDF renders at all. They add about three seconds.
 RUN RESUME_DATA_DIR=cv-pdf-generator/data \
     mvn -B -Dmaven.repo.local=/tmp/mvn-repo -f cv-pdf-generator/pom.xml \

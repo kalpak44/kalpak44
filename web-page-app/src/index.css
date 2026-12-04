@@ -1,8 +1,8 @@
 /* ------------------------------------------------------------------
    Reset
 
-   Replaces Tailwind's preflight. The site uses no utility classes — every
-   selector here is hand-written — so the framework was shipping ~6KB of
+   Replaces Tailwind's preflight. The site uses no utility classes - every
+   selector here is hand-written - so the framework was shipping ~6KB of
    reset and theme scaffolding for nothing. These are the preflight rules
    the layout actually depends on.
    ------------------------------------------------------------------ */
@@ -1005,7 +1005,7 @@ a.pp-card:hover {
   gap: 2rem;
 }
 
-/* Stretched link — the title anchor's pseudo-element is the card's hit area. */
+/* Stretched link - the title anchor's pseudo-element is the card's hit area. */
 .pp-item__link {
   color: inherit;
   text-decoration: none;
@@ -1413,7 +1413,7 @@ a.pp-card:hover {
   opacity: 1;
 }
 
-/* A code block rendered by ReactMarkdown's default <pre> — in practice only
+/* A code block rendered by ReactMarkdown's default <pre> - in practice only
    mermaid sources, before the effect replaces them with an SVG. */
 .pp-pre {
   margin: 0;

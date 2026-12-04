@@ -104,7 +104,7 @@ export function Markdown({ content }) {
         components={{
           img: ({ ...props }) => <img loading="lazy" {...props} />,
           // Mermaid sources sit in a bare <pre> until the effect swaps in the
-          // rendered SVG. Styling it keeps a slow — or failed — render looking
+          // rendered SVG. Styling it keeps a slow - or failed - render looking
           // like a code block instead of raw text spilling past the column.
           pre: ({ ...props }) => <pre className="pp-pre" {...props} />,
           table: ({ ...props }) => (

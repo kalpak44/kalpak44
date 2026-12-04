@@ -1,10 +1,10 @@
-**RAG (Retrieval-Augmented Generation)** is an approach where a language model, before answering, first retrieves relevant materials from an external source — documentation, knowledge bases, CRM, Confluence, GitHub, Notion, PDFs, databases, etc.
+**RAG (Retrieval-Augmented Generation)** is an approach where a language model, before answering, first retrieves relevant materials from an external source - documentation, knowledge bases, CRM, Confluence, GitHub, Notion, PDFs, databases, etc.
 
 A regular LLM answers from what it learned during training. RAG additionally grounds the answer in **your actual data**.
 
 # The Two-Loop Architecture
 
-RAG splits work into two independent loops — ingestion (building the index) and retrieval (answering queries).
+RAG splits work into two independent loops - ingestion (building the index) and retrieval (answering queries).
 
 ```mermaid
 flowchart TB
@@ -76,11 +76,11 @@ flowchart TD
     MODEL -->|"answer + sources"| UI
 ```
 
-# Loop 1 — Data Ingestion
+# Loop 1 - Data Ingestion
 
 ## Step 1: Data Sources
 
-Everything that holds knowledge about your system. RAG does not replace sources — it searches them.
+Everything that holds knowledge about your system. RAG does not replace sources - it searches them.
 
 - GitLab / GitHub with docs-as-code
 - Confluence, Notion
@@ -125,7 +125,7 @@ Each stored artifact may include:
 
 ## Step 4: Chunking Service
 
-Splits documents into small semantic pieces. For developer documentation, cut by **structure** — not by character count:
+Splits documents into small semantic pieces. For developer documentation, cut by **structure** - not by character count:
 
 | Chunk type          | Example                 |
 | ------------------- | ----------------------- |
@@ -140,7 +140,7 @@ Splits documents into small semantic pieces. For developer documentation, cut by
 
 ## Step 5: Embedding Service
 
-Converts each chunk into a numerical vector (embedding). Enables **semantic search** — finding relevant chunks even when exact words differ.
+Converts each chunk into a numerical vector (embedding). Enables **semantic search** - finding relevant chunks even when exact words differ.
 
 Example: the query _"How to create an order request?"_ can surface `POST /orders` even if the word "request" never appears in the spec.
 
@@ -196,7 +196,7 @@ Every chunk must carry rich metadata to filter results correctly and respect acc
 
 Without metadata the system will confuse different systems, versions, products, roles, and document statuses.
 
-# Loop 2 — Query & Answer
+# Loop 2 - Query & Answer
 
 ```mermaid
 sequenceDiagram
@@ -238,7 +238,7 @@ Searches the index and returns 20–50 candidate chunks. Uses both vector simila
 
 ## Step 3: Reranker
 
-Re-reads the question alongside each retrieved chunk and **re-scores them by actual usefulness** — not by vector similarity. Selects the top 5–10 chunks for the prompt.
+Re-reads the question alongside each retrieved chunk and **re-scores them by actual usefulness** - not by vector similarity. Selects the top 5–10 chunks for the prompt.
 
 > First-pass retrieval casts a wide net. Reranking is what keeps the prompt focused.
 
@@ -311,7 +311,7 @@ Without RAG, the LLM would either hallucinate an answer or say it doesn't know. 
 
 Before going to production:
 
-- [ ] Sources are the primary truth — not the RAG index
+- [ ] Sources are the primary truth - not the RAG index
 - [ ] Ingestion is triggered automatically (webhook / schedule)
 - [ ] Chunks split by structure, not character count
 - [ ] Hybrid index: vector + BM25

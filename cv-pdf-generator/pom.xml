@@ -30,7 +30,7 @@
 
     <!-- spark-core asks for slf4j-api 1.7.25 and slf4j-simple for 1.7.36. Both sit at
          depth 2, so Maven's nearest-wins tie-break went to whichever was declared first
-         — the binding ran against the older API by accident of ordering. Pinning it to
+         - the binding ran against the older API by accident of ordering. Pinning it to
          the same property as the binding makes the pair move together, including when
          Dependabot bumps that property. -->
     <dependencyManagement>

@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import { projects } from '../data/projects.js'
-import { Markdown } from '../components/Markdown.jsx'
+import { MarkdownCards } from '../components/MarkdownCards.jsx'
 import { Icon } from '../components/Icon.jsx'
 import { Reveal } from '../components/Reveal.jsx'
 import { NotFoundBlock } from '../components/NotFoundBlock.jsx'
@@ -45,7 +45,7 @@ export default function ProjectDetails() {
   return (
     <article>
       <section className="pp-section pp-pageintro">
-        <div className="pp-inner pp-inner--narrow">
+        <div className="pp-inner">
           <Reveal className="pp-stack">
             <Link to="/projects" className="pp-backlink">
               <Icon name="arrow-left" size={16} />
@@ -86,8 +86,8 @@ export default function ProjectDetails() {
       <hr className="pp-rule" />
 
       <section className="pp-section">
-        <div className="pp-inner pp-inner--narrow">
-          <Markdown content={project.details} />
+        <div className="pp-inner">
+          <MarkdownCards content={project.details} />
         </div>
       </section>
     </article>
