@@ -61,11 +61,16 @@ FROM nginx:1.31-alpine-slim
 # zlib 1.3.2-r0 in the same tag carries CVE-2026-85091 (High), fixed in 1.3.2-r1, which
 # Alpine v3.24 also publishes; pull that in for the same reason.
 #
-# libcrypto3/libssl3 3.5.8-r0 in the same tag carry 13 openssl CVEs (CVE-2026-54873,
-# CVE-2026-72897, CVE-2026-84782, CVE-2026-84784, and nine Medium/Low) whose NVD ranges
-# for the 3.5 series end at < 3.5.9; Alpine v3.24 publishes 3.5.9-r0. The soname is
-# unchanged (libcrypto.so.3, libssl.so.3), so this is the same patch-level pull.
-RUN apk upgrade --no-cache pcre2 zlib libcrypto3 libssl3
+# libcrypto3/libssl3 in the same tag carry the 3.5-series openssl CVEs. The tag ships
+# 3.5.9-r1 while Alpine v3.24 publishes 3.5.10-r0: CVE-2026-124709 and CVE-2026-107493
+# are fixed in 3.5.9-r2, and CVE-2026-107494, CVE-2026-121482, CVE-2026-84786 and
+# CVE-2026-120666 in 3.5.10-r0. The soname is unchanged (libcrypto.so.3, libssl.so.3),
+# so this is the same patch-level pull.
+#
+# busybox, busybox-binsh and ssl_client in the same tag carry CVE-2026-140044 (High),
+# fixed in 1.37.0-r32, which Alpine v3.24 publishes.
+RUN apk upgrade --no-cache pcre2 zlib libcrypto3 libssl3 \
+    busybox busybox-binsh ssl_client
 
 WORKDIR /usr/share/nginx/html
 
