@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import { projects } from '../data/projects.js'
-import { MarkdownCards } from '../components/MarkdownCards.jsx'
+import { Markdown } from '../components/Markdown.jsx'
 import { Icon } from '../components/Icon.jsx'
 import { Reveal } from '../components/Reveal.jsx'
 import { NotFoundBlock } from '../components/NotFoundBlock.jsx'
@@ -43,53 +43,52 @@ export default function ProjectDetails() {
   }
 
   return (
-    <article>
-      <section className="pp-section pp-pageintro">
-        <div className="pp-inner">
-          <Reveal className="pp-stack">
-            <Link to="/projects" className="pp-backlink">
-              <Icon name="arrow-left" size={16} />
-              Projects
-            </Link>
+    <article className="pp-section pp-docpage">
+      <div className="pp-inner">
+        <Reveal className="pp-stack">
+          <Link to="/projects" className="pp-backlink">
+            <Icon name="arrow-left" size={16} />
+            Projects
+          </Link>
 
-            <h1 className="pp-h1">{project.title}</h1>
-            <p className="pp-lead">{project.summary}</p>
+          <div className="pp-card pp-doc">
+            <header className="pp-doc__head pp-stack">
+              <div className="pp-doc__top">
+                <h1 className="pp-h1">{project.title}</h1>
 
-            <ul className="pp-taglist">
-              {project.technologies.map((tech) => (
-                <li key={tech} className="pp-tag">
-                  {tech}
-                </li>
-              ))}
-            </ul>
+                <div className="pp-actions pp-doc__actions">
+                  {EXTERNAL_LINKS.filter(({ key }) => project[key]).map(
+                    ({ key, label, icon }) => (
+                      <a
+                        key={key}
+                        className={`pp-btn pp-btn--sm${key === 'url' ? ' pp-btn--solid' : ''}`}
+                        href={project[key]}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <Icon name={icon} size={15} />
+                        {label}
+                      </a>
+                    )
+                  )}
+                </div>
+              </div>
 
-            <div className="pp-actions">
-              {EXTERNAL_LINKS.filter(({ key }) => project[key]).map(
-                ({ key, label, icon }) => (
-                  <a
-                    key={key}
-                    className={`pp-btn${key === 'url' ? ' pp-btn--solid' : ''}`}
-                    href={project[key]}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <Icon name={icon} size={16} />
-                    {label}
-                  </a>
-                )
-              )}
-            </div>
-          </Reveal>
-        </div>
-      </section>
+              <p className="pp-lead">{project.summary}</p>
 
-      <hr className="pp-rule" />
+              <ul className="pp-taglist">
+                {project.technologies.map((tech) => (
+                  <li key={tech} className="pp-tag">
+                    {tech}
+                  </li>
+                ))}
+              </ul>
+            </header>
 
-      <section className="pp-section">
-        <div className="pp-inner">
-          <MarkdownCards content={project.details} />
-        </div>
-      </section>
+            <Markdown content={project.details} />
+          </div>
+        </Reveal>
+      </div>
     </article>
   )
 }

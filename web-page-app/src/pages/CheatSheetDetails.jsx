@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router'
 import { cheatsheets } from '../data/cheatsheets.js'
-import { MarkdownCards } from '../components/MarkdownCards.jsx'
+import { Markdown } from '../components/Markdown.jsx'
 import { Icon } from '../components/Icon.jsx'
 import { Reveal } from '../components/Reveal.jsx'
 import { NotFoundBlock } from '../components/NotFoundBlock.jsx'
@@ -37,28 +37,24 @@ export default function CheatSheetDetails() {
   }
 
   return (
-    <article>
-      <section className="pp-section pp-pageintro">
-        <div className="pp-inner">
-          <Reveal className="pp-stack">
-            <Link to="/cheat-sheets" className="pp-backlink">
-              <Icon name="arrow-left" size={16} />
-              Cheat Sheets
-            </Link>
+    <article className="pp-section pp-docpage">
+      <div className="pp-inner">
+        <Reveal className="pp-stack">
+          <Link to="/cheat-sheets" className="pp-backlink">
+            <Icon name="arrow-left" size={16} />
+            Cheat Sheets
+          </Link>
 
-            <h1 className="pp-h1">{cheatsheet.title}</h1>
-            <p className="pp-lead">{cheatsheet.summary}</p>
-          </Reveal>
-        </div>
-      </section>
+          <div className="pp-card pp-doc">
+            <header className="pp-doc__head pp-stack">
+              <h1 className="pp-h1">{cheatsheet.title}</h1>
+              <p className="pp-lead">{cheatsheet.summary}</p>
+            </header>
 
-      <hr className="pp-rule" />
-
-      <section className="pp-section">
-        <div className="pp-inner">
-          <MarkdownCards content={cheatsheet.details} />
-        </div>
-      </section>
+            <Markdown content={cheatsheet.details} />
+          </div>
+        </Reveal>
+      </div>
     </article>
   )
 }

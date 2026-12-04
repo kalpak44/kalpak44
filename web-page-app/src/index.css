@@ -1241,9 +1241,89 @@ a.pp-card:hover {
   margin-top: 0;
 }
 
+/* A document that opens with a section heading needs no divider above it. */
+.pp-prose > h2:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Sheets written with # sections: the subsection straight under one is part of it, so
+   it gets no second divider. */
+.pp-prose h1 + h2 {
+  margin-top: 1.5rem;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* A detail page is one card holding the whole document: its title block, then the body. */
+.pp-doc {
+  padding: 3rem 3.5rem;
+}
+
+.pp-doc__head {
+  padding-bottom: 2.25rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+/* Title on the left, the project's links on the right; they stack on a phone. */
+.pp-doc__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.pp-doc__actions {
+  flex-shrink: 0;
+  margin-top: 0.4rem;
+}
+
+/* A document title shares its row with the links, so it runs a step smaller than a page title. */
+.pp-doc .pp-h1 {
+  font-size: 2.25rem;
+  letter-spacing: -0.035rem;
+}
+
+@media (max-width: 736px) {
+  .pp-doc__top {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .pp-doc__actions {
+    margin-top: 0;
+  }
+}
+
+.pp-docpage {
+  padding-top: calc(var(--pad-v) * 0.6);
+}
+
+@media (max-width: 736px) {
+  .pp-doc {
+    padding: 1.5rem 1.25rem;
+  }
+}
+
 .pp-prose ul,
 .pp-prose ol {
   padding-left: 1.3rem;
+}
+
+/* The reset strips list markers everywhere; prose lists need them back, or nested
+   points read as loose indented lines. */
+.pp-prose ul {
+  list-style: disc;
+}
+
+.pp-prose ol {
+  list-style: decimal;
+}
+
+.pp-prose li > ul {
+  list-style: circle;
+  margin-top: 0.4rem;
 }
 
 .pp-prose li + li {
@@ -1442,6 +1522,7 @@ a.pp-card:hover {
 
 .pp-diagram {
   display: flex;
+  align-items: flex-start;
   justify-content: center;
   overflow-x: auto;
   padding: 1.5rem;
