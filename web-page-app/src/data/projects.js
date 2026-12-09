@@ -43,9 +43,9 @@ export const projects = [
   },
   {
     id: 'kewbi',
-    title: 'kewbi.ai - AI Workspaces for Everyday Automation',
+    title: 'Kewbi - AI Cubes for Everyday Automation',
     summary:
-      'A platform I built to automate routine tasks in isolated VMs. Users build and configure their workspace through OpenCode, then can share useful setup instructions as community recipes for others to use.',
+      'A platform I built to automate routine tasks in isolated VMs called cubes. Users build and configure their cube through conversation with an OpenCode agent, using the AI connector of their choice, then can share useful setup instructions as community Blocks for others to use.',
     technologies: [
       'Java 25',
       'Spring Boot',
@@ -55,11 +55,16 @@ export const projects = [
       'OpenCode',
       'MCP',
       'OpenRouter',
+      'DeepSeek',
       'PostgreSQL',
       'Flyway',
       'HashiCorp Vault',
       'Docker',
       'WebSockets',
+      'Hetzner Cloud',
+      'k3s',
+      'Cloudflare',
+      'nftables',
       'Auth0',
       'Stripe',
       'Tailwind CSS',
