@@ -2,7 +2,7 @@
 
 I kept finding small things I wanted to automate: checking information, working with email and calendars, running a script regularly, or putting a small application online. Each task was manageable. Setting up the tools, connecting accounts, and remembering how everything worked was the part I kept repeating.
 
-workspaced-ai grew out of that frustration. I wanted to open a workspace, describe what I needed to OpenCode, and build it there through conversation. The files, tools, and services stay in that workspace for the next session. When someone builds something useful, they can turn the setup into instructions and share them so other people can build it in their own workspaces.
+kewbi.ai grew out of that frustration. I wanted to open a workspace, describe what I needed to OpenCode, and build it there through conversation. The files, tools, and services stay in that workspace for the next session. When someone builds something useful, they can turn the setup into instructions and share them so other people can build it in their own workspaces.
 
 The philosophy is simple: give the agent a useful environment, keep its work within a clear boundary, and turn the things it learns into reusable instructions.
 
@@ -132,4 +132,4 @@ Auth0 handles sign-in, while Stripe handles payments. Keeping those responsibili
 
 I want to spend less time rebuilding the surroundings of a task. A user should be able to build what they need with OpenCode in their own isolated workspace and keep using it. When that work could help someone else, a community recipe passes on the instructions so they can build it too.
 
-[Explore workspaced-ai](https://workspaced.online/) · [Read the source](https://github.com/kalpak44/workspaced-ai)
+[Explore kewbi.ai](https://kewbi.ai/)

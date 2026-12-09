@@ -1,7 +1,7 @@
 import bunkerMd from './projects/bunker.md?raw'
 import nocoGoogleConnectorMd from './projects/noco-google-connector.md?raw'
 import homelabMd from './projects/homelab.md?raw'
-import workspacedMd from './projects/workspaced-ai.md?raw'
+import kewbiMd from './projects/kewbi.md?raw'
 import codeViewerMd from './projects/code-viewer-bot.md?raw'
 import k8sUtilMd from './projects/k8s-utility-containers.md?raw'
 import miteAssistantMd from './projects/mite-assistant-mcp.md?raw'
@@ -42,8 +42,8 @@ export const projects = [
     details: homelabMd,
   },
   {
-    id: 'workspaced-ai',
-    title: 'workspaced-ai - AI Workspaces for Everyday Automation',
+    id: 'kewbi',
+    title: 'kewbi.ai - AI Workspaces for Everyday Automation',
     summary:
       'A platform I built to automate routine tasks in isolated VMs. Users build and configure their workspace through OpenCode, then can share useful setup instructions as community recipes for others to use.',
     technologies: [
@@ -65,9 +65,8 @@ export const projects = [
       'Tailwind CSS',
       'Vite',
     ],
-    github: 'https://github.com/kalpak44/workspaced-ai',
-    url: 'https://workspaced.online/',
-    details: workspacedMd,
+    url: 'https://kewbi.ai/',
+    details: kewbiMd,
   },
   {
     id: 'forma-dsl',
