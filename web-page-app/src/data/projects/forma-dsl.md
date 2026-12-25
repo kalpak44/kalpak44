@@ -25,8 +25,18 @@ model "riser" {
 - An MCP server (`forma-dsl-mcp`) that lets an AI assistant write and solve `.forma` files directly over stdio
 - A browser editor (CodeMirror + three.js) with live re-solving as a parameter slider moves
 - Syntax highlighting, the editor's examples, and the MCP server's tool catalogue are all generated from the language's own registries, so nothing describing the language can drift from what it actually accepts
-- Two npm packages (`forma-dsl`, `forma-dsl-mcp`) published via npm's OIDC trusted publishing, versioned together from the same tag
+- Three npm packages (`forma-dsl`, `forma-dsl-cli`, `forma-dsl-mcp`) published via npm's OIDC trusted publishing, versioned together from the same tag
 - A reference manual built from the same source, with every internal link checked at build time
+
+### Packages
+
+| Package | What it is | Downloads |
+| --- | --- | --- |
+| [`forma-dsl`](https://www.npmjs.com/package/forma-dsl) | The language, its evaluator and the geometry kernel binding | [stats](https://npm-stat.com/charts.html?package=forma-dsl) |
+| [`forma-dsl-cli`](https://www.npmjs.com/package/forma-dsl-cli) | The `forma` command: solve a document to STL in a build, no browser | [stats](https://npm-stat.com/charts.html?package=forma-dsl-cli) |
+| [`forma-dsl-mcp`](https://www.npmjs.com/package/forma-dsl-mcp) | An MCP server over stdio that writes and solves `.forma` files | [stats](https://npm-stat.com/charts.html?package=forma-dsl-mcp) |
+
+[Compare downloads of all three](https://npm-stat.com/charts.html?package=forma-dsl&package=forma-dsl-cli&package=forma-dsl-mcp)
 
 **Purpose:** figuring out what a small, typed, declarative modeling language should look like - parsing, evaluation, a geometry kernel, and the tooling around all three - end to end.
 
