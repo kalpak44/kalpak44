@@ -30,11 +30,11 @@ model "riser" {
 
 ### Packages
 
-| Package | What it is | Downloads |
-| --- | --- | --- |
-| [`forma-dsl`](https://www.npmjs.com/package/forma-dsl) | The language, its evaluator and the geometry kernel binding | [stats](https://npm-stat.com/charts.html?package=forma-dsl) |
+| Package                                                        | What it is                                                          | Downloads                                                       |
+| -------------------------------------------------------------- | ------------------------------------------------------------------- | --------------------------------------------------------------- |
+| [`forma-dsl`](https://www.npmjs.com/package/forma-dsl)         | The language, its evaluator and the geometry kernel binding         | [stats](https://npm-stat.com/charts.html?package=forma-dsl)     |
 | [`forma-dsl-cli`](https://www.npmjs.com/package/forma-dsl-cli) | The `forma` command: solve a document to STL in a build, no browser | [stats](https://npm-stat.com/charts.html?package=forma-dsl-cli) |
-| [`forma-dsl-mcp`](https://www.npmjs.com/package/forma-dsl-mcp) | An MCP server over stdio that writes and solves `.forma` files | [stats](https://npm-stat.com/charts.html?package=forma-dsl-mcp) |
+| [`forma-dsl-mcp`](https://www.npmjs.com/package/forma-dsl-mcp) | An MCP server over stdio that writes and solves `.forma` files      | [stats](https://npm-stat.com/charts.html?package=forma-dsl-mcp) |
 
 [Compare downloads of all three](https://npm-stat.com/charts.html?package=forma-dsl&package=forma-dsl-cli&package=forma-dsl-mcp)
 
