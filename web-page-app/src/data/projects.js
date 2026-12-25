@@ -1,4 +1,3 @@
-import bunkerMd from './projects/bunker.md?raw'
 import nocoGoogleConnectorMd from './projects/noco-google-connector.md?raw'
 import homelabMd from './projects/homelab.md?raw'
 import kewbiMd from './projects/kewbi.md?raw'
@@ -166,27 +165,6 @@ export const projects = [
     ],
     url: 'https://planner.pavel-usanli.online/',
     details: capacityPlannerMd,
-  },
-  {
-    id: 'bunker',
-    title: 'Bunker - Real-Time Browser Party Game',
-    summary:
-      'A fast, browser-based real-time party game inspired by the popular "Bunker" format. Players receive survival characters with hidden attributes and must convince others why they deserve a spot in the bunker during escalating disaster rounds.',
-    technologies: [
-      'Java',
-      'Spark Java',
-      'WebSockets',
-      'JavaScript',
-      'Tailwind CSS',
-      'SonarCloud',
-      'JaCoCo',
-      'Jib',
-      'Docker',
-      'Maven',
-    ],
-    github: 'https://github.com/kalpak44/bunker-party',
-    url: 'https://bunker.pavel-usanli.online/',
-    details: bunkerMd,
   },
   {
     id: 'mite-assistant-mcp',
